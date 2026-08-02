@@ -1,0 +1,6 @@
+{
+  "name": "로또 6/45 추첨기",
+  "description": "실시간 3D 물리 추첨 연출, 반자동/고정수/제외수 설정, AI 꿈해몽 번호 추천, 로또 용지 발급 및 당첨 수뮬레이션을 제공하는 고급 로또 추첨기",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
